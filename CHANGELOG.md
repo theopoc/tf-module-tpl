@@ -1,3 +1,5 @@
+## [1.13.46](https://github.com/theopoc/tf-module-tpl/compare/v1.13.45...v1.13.46) (2026-12-08)
+
 ## [1.13.45](https://github.com/theopoc/tf-module-tpl/compare/v1.13.44...v1.13.45) (2026-12-07)
 
 ## [1.13.44](https://github.com/theopoc/tf-module-tpl/compare/v1.13.43...v1.13.44) (2026-11-30)
