@@ -41,7 +41,7 @@ jobs:
             --data module_description="Example module" \
             --data author_name="Test Author" \
             --data ci_provider=${{ matrix.ci_provider }} \
-      - uses: jdx/mise-action@fc42bcc7ddbf51124c30f95a877a0c5168a3bfde # v5
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5
         with:
           working_directory: ${{ github.workspace }}/mise-render
           cache: true
